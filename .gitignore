@@ -1,0 +1,38 @@
+# Secrets & credentials — NEVER commit
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+token.json
+*client_secret*.json
+
+# Personal data & resume — NEVER commit
+resume.pdf
+*.pdf
+data/
+logs/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,40 @@
+{
+  "_comment": "Starter list of public Greenhouse/Lever/Ashby boards for robotics discovery. Boards returning 404 are safely skipped; customize with verified board slugs anytime.",
+  "boards": [
+    {
+      "name": "ANYbotics",
+      "ats_type": "ashby",
+      "slug": "anybotics",
+      "org_type": "startup",
+      "country_code": "CH"
+    },
+    {
+      "name": "Skild AI",
+      "ats_type": "ashby",
+      "slug": "skild-ai",
+      "org_type": "startup",
+      "country_code": "US"
+    },
+    {
+      "name": "Physical Intelligence",
+      "ats_type": "ashby",
+      "slug": "physicalintelligence",
+      "org_type": "startup",
+      "country_code": "US"
+    },
+    {
+      "name": "Agile Robots",
+      "ats_type": "greenhouse",
+      "slug": "agilerobots",
+      "org_type": "startup",
+      "country_code": "DE"
+    },
+    {
+      "name": "Neura Robotics",
+      "ats_type": "lever",
+      "slug": "neura-robotics",
+      "org_type": "startup",
+      "country_code": "DE"
+    }
+  ]
+}
